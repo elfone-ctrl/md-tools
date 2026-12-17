@@ -3,7 +3,7 @@
 Download videos and music from YouTube, X, Instagram, TikTok and more than 1,000 other sites, right from Firefox.
 The work is done by [yt-dlp](https://github.com/yt-dlp/yt-dlp) on your own computer: no website in between, no ads, no account.
 
-**[Download for Firefox](https://github.com/elfone-ctrl/md-tools/releases/latest/download/media-downloader.xpi)** · version 1.6.2 · Windows
+**[Download for Firefox](https://github.com/hashgesh-alt/md-tools/releases/latest/download/media-downloader.xpi)** · version 1.6.2 · Windows
 
 <p>
 <img src="screenshots/popup-download.png" width="260" alt="Choosing the quality of a video">
