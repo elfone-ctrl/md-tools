@@ -11,6 +11,15 @@ The work is done by [yt-dlp](https://github.com/yt-dlp/yt-dlp) on your own compu
 <img src="screenshots/popup-settings.png" width="260" alt="Settings">
 </p>
 
+## Where is the download button?
+| Page | Button |
+|---|---|
+| YouTube video | In the row under the video, left of **Like** |
+| YouTube Shorts | In the column right of the video, above **Like** |
+| X (Twitter) | Under the post, in the reply / repost / like row |
+| Instagram, TikTok and other sites | Move the mouse over the video: the button appears at its top left |
+| Any page | The toolbar icon, or right-click > *Download video* / *Download as MP3* |
+
 ## Install (2 minutes)
 1. Open the download link above in **Firefox** (desktop, version 140 or newer).
    Click the downloaded file in Firefox's download list, then click **Add**.
