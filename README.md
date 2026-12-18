@@ -3,7 +3,7 @@
 Download videos and music from YouTube, X, Instagram, TikTok and more than 1,000 other sites, right from Firefox.
 The work is done by [yt-dlp](https://github.com/yt-dlp/yt-dlp) on your own computer: no website in between, no ads, no account.
 
-**[Download for Firefox](https://github.com/hashgesh-alt/md-tools/releases/latest/download/media-downloader.xpi)** · version 1.6.2 · Windows
+**[Download for Firefox](https://github.com/hashgesh-alt/md-tools/releases/latest/download/media-downloader.xpi)** · version 1.6.3 · Windows
 
 <p>
 <img src="screenshots/popup-download.png" width="260" alt="Choosing the quality of a video">
@@ -17,7 +17,8 @@ The work is done by [yt-dlp](https://github.com/yt-dlp/yt-dlp) on your own compu
 | YouTube video | In the row under the video, left of **Like** |
 | YouTube Shorts | In the column right of the video, above **Like** |
 | X (Twitter) | Under the post, in the reply / repost / like row |
-| Instagram, TikTok and other sites | Move the mouse over the video: the button appears at its top left |
+| Instagram | Next to Like / Comment / Share under the post (or at the top left of the video) |
+| TikTok and other sites | Move the mouse over the video: the button appears at its top left |
 | Any page | The toolbar icon, or right-click > *Download video* / *Download as MP3* |
 
 ## Install (2 minutes)
@@ -80,10 +81,9 @@ Every part is checked against its official checksum before it is used. The add-o
 - **Mac or Linux?** Not yet, the setup is for Windows.
 - **Antivirus warning?** The setup is a plain script that is not code-signed, so Windows and some antivirus programs ask once. Do not turn your protection off; choose *Run anyway* or *Allow*.
 
-## What's new in 1.6.2
-- The setup page saves the setup file by itself; the only click left is Run setup.
-- The setup page explains what is installed on the computer and which sites are supported.
-- Firefox updates the add-on by itself from the public download page (from this version on).
+## What's new in 1.6.3
+- Instagram: the download button now sits next to Like / Comment / Share under the post, and is always visible.
+- Instagram: if that row is not found (for example when logged out), the button stays at the top left of the video without hovering.
 
 ---
 Use it only for content you have the right to download.
